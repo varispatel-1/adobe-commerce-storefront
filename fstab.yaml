@@ -1,0 +1,7 @@
+mountpoints:
+  /:
+    url: https://content.da.live/varispatel-1/adobe-commerce-storefront/
+    type: markup
+
+folders:
+  /products/: /products/default
